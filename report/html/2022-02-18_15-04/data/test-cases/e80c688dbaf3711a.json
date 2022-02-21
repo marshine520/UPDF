@@ -1,0 +1,139 @@
+{
+  "uid" : "e80c688dbaf3711a",
+  "name" : "test_VacationVibesstickerpackagedownload",
+  "fullName" : "scripts.test_stickerpackagedownload.Teststickerpackagedownload#test_VacationVibesstickerpackagedownload",
+  "historyId" : "d8540fb2e37cf3be491f6e4e70d455ee",
+  "time" : {
+    "start" : 1645167891488,
+    "stop" : 1645167891611,
+    "duration" : 123
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "请求属性值配置",
+      "time" : {
+        "start" : 1645167891488,
+        "stop" : 1645167891488,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "请求参数配置",
+      "time" : {
+        "start" : 1645167891488,
+        "stop" : 1645167891488,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "发送请求并返回数据",
+      "time" : {
+        "start" : 1645167891488,
+        "stop" : 1645167891611,
+        "duration" : 123
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "对返回数据进行断言",
+      "time" : {
+        "start" : 1645167891611,
+        "stop" : 1645167891611,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 4
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "获取移动端贴纸资源下载地址测试"
+  }, {
+    "name" : "story",
+    "value" : "Post请求获取移动端Vacation Vibes贴纸资源下载地址测试"
+  }, {
+    "name" : "severity",
+    "value" : "critical"
+  }, {
+    "name" : "parentSuite",
+    "value" : "scripts"
+  }, {
+    "name" : "suite",
+    "value" : "test_stickerpackagedownload"
+  }, {
+    "name" : "subSuite",
+    "value" : "Teststickerpackagedownload"
+  }, {
+    "name" : "host",
+    "value" : "Marshine"
+  }, {
+    "name" : "thread",
+    "value" : "41288-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "scripts.test_stickerpackagedownload"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "critical",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "e80c688dbaf3711a.json",
+  "parameterValues" : [ ]
+}

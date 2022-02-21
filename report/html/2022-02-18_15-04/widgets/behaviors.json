@@ -1,0 +1,114 @@
+{
+  "total" : 19,
+  "items" : [ {
+    "uid" : "909a91712a942ab9776f86aad2f8e664",
+    "name" : "获取移动端贴纸资源下载地址测试",
+    "statistic" : {
+      "failed" : 1,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 230,
+      "unknown" : 0,
+      "total" : 231
+    }
+  }, {
+    "uid" : "15837411c8186dda71b49e113b1a9742",
+    "name" : "获取移动端模板资源下载地址测试",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 165,
+      "unknown" : 0,
+      "total" : 165
+    }
+  }, {
+    "uid" : "a72170ed41ca1d854f8daadae6f55f70",
+    "name" : "获取移动端特效资源下载地址测试",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 29,
+      "unknown" : 0,
+      "total" : 29
+    }
+  }, {
+    "uid" : "feded3832105329522ff319e27d0e5d2",
+    "name" : "获取移动端文字模板资源下载地址测试",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 25,
+      "unknown" : 0,
+      "total" : 25
+    }
+  }, {
+    "uid" : "94e1637a7b19343e9f872f0ee7fae52c",
+    "name" : "获取移动端滤镜资源下载地址测试",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 21,
+      "unknown" : 0,
+      "total" : 21
+    }
+  }, {
+    "uid" : "733eef54c784d7ccd56d2edde459c5a4",
+    "name" : "获取移动端贴纸资源详情测试",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 17,
+      "unknown" : 0,
+      "total" : 17
+    }
+  }, {
+    "uid" : "26cf7858e4e7d3e3a60ac71cfde1317c",
+    "name" : "获取移动端滤镜资源详情测试",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 15,
+      "unknown" : 0,
+      "total" : 15
+    }
+  }, {
+    "uid" : "56bfa21b8ef5a7b713186e6808d79d9d",
+    "name" : "获取移动端转场资源下载地址测试",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 15,
+      "unknown" : 0,
+      "total" : 15
+    }
+  }, {
+    "uid" : "7a560bc62a16846da9b4991aa9be1482",
+    "name" : "获取移动端特效资源详情测试",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 12,
+      "unknown" : 0,
+      "total" : 12
+    }
+  }, {
+    "uid" : "4accdc59caa662f590080004b3f8502d",
+    "name" : "获取移动端字体资源详情测试",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 11,
+      "unknown" : 0,
+      "total" : 11
+    }
+  } ]
+}

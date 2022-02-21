@@ -1,0 +1,139 @@
+{
+  "uid" : "3c3474ca4dd40242",
+  "name" : "test_PoolPartyPack1stickerpackagedownload",
+  "fullName" : "scripts.test_stickerpackagedownload.Teststickerpackagedownload#test_PoolPartyPack1stickerpackagedownload",
+  "historyId" : "fd1281e00f05e4ab61385328c8703bbf",
+  "time" : {
+    "start" : 1645167877135,
+    "stop" : 1645167877365,
+    "duration" : 230
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "请求属性值配置",
+      "time" : {
+        "start" : 1645167877137,
+        "stop" : 1645167877137,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "请求参数配置",
+      "time" : {
+        "start" : 1645167877137,
+        "stop" : 1645167877137,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "发送请求并返回数据",
+      "time" : {
+        "start" : 1645167877137,
+        "stop" : 1645167877365,
+        "duration" : 228
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "对返回数据进行断言",
+      "time" : {
+        "start" : 1645167877365,
+        "stop" : 1645167877365,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 4
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "获取移动端贴纸资源下载地址测试"
+  }, {
+    "name" : "story",
+    "value" : "Post请求获取移动端Pool Party贴纸资源下载地址测试"
+  }, {
+    "name" : "severity",
+    "value" : "critical"
+  }, {
+    "name" : "parentSuite",
+    "value" : "scripts"
+  }, {
+    "name" : "suite",
+    "value" : "test_stickerpackagedownload"
+  }, {
+    "name" : "subSuite",
+    "value" : "Teststickerpackagedownload"
+  }, {
+    "name" : "host",
+    "value" : "Marshine"
+  }, {
+    "name" : "thread",
+    "value" : "41288-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "scripts.test_stickerpackagedownload"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "critical",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "3c3474ca4dd40242.json",
+  "parameterValues" : [ ]
+}

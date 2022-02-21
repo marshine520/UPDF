@@ -1,0 +1,169 @@
+{
+  "uid" : "fb07d1260d27ddc8",
+  "name" : "test_Lucky_Mepackagedownload",
+  "fullName" : "scripts.test_templatespackagedownload.Testtemplatespackagedownload#test_Lucky_Mepackagedownload",
+  "historyId" : "d6389539f31fe45d2c6921191ef05a8a",
+  "time" : {
+    "start" : 1645167905256,
+    "stop" : 1645167905334,
+    "duration" : 78
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Testtemplatespackagedownload",
+    "time" : {
+      "start" : 1645167901505,
+      "stop" : 1645167901505,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "请求属性值配置",
+      "time" : {
+        "start" : 1645167905256,
+        "stop" : 1645167905256,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "请求参数配置",
+      "time" : {
+        "start" : 1645167905257,
+        "stop" : 1645167905257,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "发送请求并返回数据",
+      "time" : {
+        "start" : 1645167905257,
+        "stop" : 1645167905334,
+        "duration" : 77
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "对返回数据进行断言",
+      "time" : {
+        "start" : 1645167905334,
+        "stop" : 1645167905334,
+        "duration" : 0
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 4
+  },
+  "afterStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Testtemplatespackagedownload::0",
+    "time" : {
+      "start" : 1645167916788,
+      "stop" : 1645167916788,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "severity",
+    "value" : "critical"
+  }, {
+    "name" : "feature",
+    "value" : "获取移动端模板资源下载地址测试"
+  }, {
+    "name" : "story",
+    "value" : "Post请求获取移动端Lucky_Me资源下载地址测试"
+  }, {
+    "name" : "parentSuite",
+    "value" : "scripts"
+  }, {
+    "name" : "suite",
+    "value" : "test_templatespackagedownload"
+  }, {
+    "name" : "subSuite",
+    "value" : "Testtemplatespackagedownload"
+  }, {
+    "name" : "host",
+    "value" : "Marshine"
+  }, {
+    "name" : "thread",
+    "value" : "41288-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "scripts.test_templatespackagedownload"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "critical",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "fb07d1260d27ddc8.json",
+  "parameterValues" : [ ]
+}
